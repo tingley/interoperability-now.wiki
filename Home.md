@@ -4,7 +4,7 @@ Interoperability Now! is a group working to improve the interoperability of tool
 ## Interoperability Now! Announces Release of XLIFF:doc and TIPP Translation Interoperability Formats ##
 Interoperability Now! (IN!) is pleased to announce that the XLIFF:doc and TIPP translation interoperability formats have been finalized. IN! is an industry-driven initiative to finally provide real interoperability between translation systems and tools, something that has been woefully missing in the Localization Industry.
 
-[read more...](XLIFFdocAndTIPPReleased)
+[[read more...|XLIFFdocAndTIPPReleased]]
 
 ## Two Quick Introductions to Translation Tool Interoperability ##
 Andrzej Zydroń from XTM International talks about the need for translation package interoperability at LT-Innovate:
@@ -18,14 +18,14 @@ We have two primary areas of focus:
   * **TIPP** - The Translation Interoperability Protocol Package (TIPP) is an information container that allows the seamless exchange of information between different independent Translation Management Systems (TMS).
   * **XLIFF:doc** - A reference guide for representing documents in XLIFF files. The primary goal of XLIFF:doc is to provide a mechanism to allow lossless exchange of XLIFF data between tools in the localization workflow.
 
-Our [downloads](http://code.google.com/p/interoperability-now/downloads/list) page includes the most recent versions of the specifications and schema files. We have also made source code available for tool vendors interested in supporting the specifications to [programmatically manipulate TIP packages](http://code.google.com/p/interoperability-now/wiki/jtip).
+Our [releases page](https://github.com/tingley/interoperability-now/releases) includes the most recent versions of the specifications and schema files.
 
 ## What benefits will interoperability bring to your organization? ##
-  * [How TIP helps freelancers](BenefitsForFreelancers)
-  * [How TIP helps LSPs](BenefitsForLSPs)
-  * [How TIP helps purchasers of translation services](BenefitsForBuyers)
-  * [How TIP helps tools developers](BenefitsForToolsDevelopers)
-To learn more, check out the presentations available for download on the [Conferences](http://code.google.com/p/interoperability-now/wiki/conferences) page. Technical documentation is available from the [downloads](http://code.google.com/p/interoperability-now/downloads/list) page, and you can also reach out to us via Twitter, Linked In, and email if you have implementation questions.
+  * [[How TIP helps freelancers|BenefitsForFreelancers]]
+  * [[How TIP helps LSPs|BenefitsForLSPs]]
+  * [[How TIP helps purchasers of translation services|BenefitsForBuyers]]
+  * [[How TIP helps tools developers|BenefitsForToolsDevelopers]]
+To learn more, check out the presentations available for download in the [presentations directory](https://github.com/tingley/interoperability-now/tree/master/presentations). You can also reach out to us via Twitter, Linked In, and email if you have implementation questions.
 
 ## Who are the core developers? ##
   * [BIOLOOM Group](http://bioloom.de/): Prof. Dr. Jörg Schütz
@@ -45,6 +45,5 @@ If you are working on implementing TIP, join the [implementers' list](http://int
 Yes! We are working with the [Language Interoperability Portfolio Project (LINPORT)](http://linport.org/) to ensure that both initiatives produce a single container package format.
 
 ## Recent accomplishments ##
-  * An [online validator tool](http://snacks.dyndns.org/tipp) is now available for TIPP 1.5. Check your TIPPs to see if they are valid.
   * Version 1.5 of the TIPP format has been released.  More information can be found on the [TIPP15](TIPP15) wiki page.
-  * Please see our [meeting notes](http://code.google.com/p/interoperability-now/wiki/meetings) and [updates](http://code.google.com/p/interoperability-now/updates/list) pages for on-going updates. Please also see our [Conferences](http://code.google.com/p/interoperability-now/wiki/conferences) page for details on presentations that we’ve given at different industry conferences.
+  * Please see our meeting notes updates pages for on-going updates. Please also see our [[Conferences|conferences]] page for details on presentations that we’ve given at different industry conferences.
